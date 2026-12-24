@@ -18,4 +18,8 @@ This repository contains my C programming practice program and learning journey 
 
 // LANGUAGE 
   * C programming
+
+-> AUTHOR 
+   Debolina Ghosh
+   
     
