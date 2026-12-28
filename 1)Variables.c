@@ -1,17 +1,18 @@
 #include <stdio.h>
-int main(){
-    //variable declaration
-    int age=18;
-    float marks=90.2;
-    char grade='A';
 
-    //Print variables
-   printf("Age is: %d\n", age);
-printf("\n");
-   printf("Marks are: %.2f\n", marks);
-printf("\n");
-   printf("Grades are: %c\n", grade);
-printf("\n");
+int main()
+{
+    // Variable declaration
+    int age = 18;
+    float marks = 90.2;
+    char grade = 'A';
+
+    // Printing variables
+    puts("My Details:");
+
+    printf("Age: %d\n", age);
+    printf("Marks: %.2f\n", marks);
+    printf("Grade: %c\n", grade);
 
     return 0;
 }
