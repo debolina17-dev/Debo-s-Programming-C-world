@@ -12,7 +12,7 @@ int main()
 
     printf("Age: %d\n", age);
     printf("Marks: %.2f\n", marks);
-    printf("Grade: %c\n", grade);
+    printf("Grade is: %c\n",grade);
 
     return 0;
 }
