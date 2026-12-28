@@ -20,6 +20,6 @@ This repository contains my C programming practice program and learning journey 
   * C programming
 
 -> AUTHOR 
-   Debolina Ghosh (DEV)
+   Debolina Ghosh (DEBO)
    
     
