@@ -1,6 +1,6 @@
 // FOR LOOP
 // 1)NaturalNumbers.c
-/*#include <stdio.h>
+#include <stdio.h>
 int main(){
     int n;
     printf("Enter a number:");
@@ -61,7 +61,7 @@ int main(){
     printf("Sum of n numbers:%d",sum);
     return 0;
 }
-*/
+
 
 //5)Factorial of numbers
 #include <stdio.h>
